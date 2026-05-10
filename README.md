@@ -19,8 +19,7 @@ Hi there! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/ma
 
 ## 🙋‍♂️ About Me
 
-
-
+<img width="266" height="200" alt="profile" src="https://github.com/user-attachments/assets/b758dbfa-29ed-4130-8f85-7a47785857df" align="right"/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6A9FBF&width=500&lines=Integration+%7C+Automation+Enthusiast;Always+learning+something+new...+%F0%9F%92%BB" alt="Typing SVG" />
 
 - 🌍 Based in **Hyderabad**
